@@ -6,13 +6,30 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		FF9311702F9A87E800328DB0 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = FF93116F2F9A87E800328DB0 /* Supabase */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		FF9310A92F9A83DD00328DB0 /* Via.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Via.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		FF9311722F9A891900328DB0 /* Exceptions for "Via" folder in "Via" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = FF9310A82F9A83DD00328DB0 /* Via */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		FF9310AB2F9A83DD00328DB0 /* Via */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				FF9311722F9A891900328DB0 /* Exceptions for "Via" folder in "Via" target */,
+			);
 			path = Via;
 			sourceTree = "<group>";
 		};
@@ -23,6 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FF9311702F9A87E800328DB0 /* Supabase in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,6 +51,7 @@
 			isa = PBXGroup;
 			children = (
 				FF9310AB2F9A83DD00328DB0 /* Via */,
+				FF93116E2F9A87E800328DB0 /* Frameworks */,
 				FF9310AA2F9A83DD00328DB0 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +62,13 @@
 				FF9310A92F9A83DD00328DB0 /* Via.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		FF93116E2F9A87E800328DB0 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -65,6 +91,7 @@
 			);
 			name = Via;
 			packageProductDependencies = (
+				FF93116F2F9A87E800328DB0 /* Supabase */,
 			);
 			productName = Via;
 			productReference = FF9310A92F9A83DD00328DB0 /* Via.app */;
@@ -94,6 +121,9 @@
 			);
 			mainGroup = FF9310A02F9A83DC00328DB0;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				FF9311122F9A84BB00328DB0 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = FF9310AA2F9A83DD00328DB0 /* Products */;
 			projectDirPath = "";
@@ -177,7 +207,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -234,7 +264,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -251,8 +281,15 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = XCXBQLHFG2;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Via/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Via использует камеру для фото точек интереса ";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "Via отслеживает маршрут во время путешествия";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Via отслеживает геолокацию для трекинга маршрута";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Via сохраняет открытки в галерею ";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Via сохроняет открытки в галерею";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -282,8 +319,15 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = XCXBQLHFG2;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Via/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Via использует камеру для фото точек интереса ";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "Via отслеживает маршрут во время путешествия";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Via отслеживает геолокацию для трекинга маршрута";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Via сохраняет открытки в галерею ";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Via сохроняет открытки в галерею";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -328,6 +372,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		FF9311122F9A84BB00328DB0 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		FF93116F2F9A87E800328DB0 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FF9311122F9A84BB00328DB0 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = FF9310A12F9A83DD00328DB0 /* Project object */;
 }
